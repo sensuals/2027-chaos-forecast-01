@@ -8,28 +8,29 @@ photographed or quoted, land in one hearing, make the
 chaos believable as economics through jobs, prices,
 credit or trade, and need no explanation.
 
-Locked line after three duel judges against the live
-rival corpus (545 texts): a daughter's lunchbox
-holding plain rice and a laminated photo of chicken,
-good for 190 school days. The scene is a picture
-inside a picture a columnist can see at once: the
-lunchbox opens, the rice is real, the chicken is a
-photograph. The 190 school days give the forecast a
-precise, falsifiable figure: the crisis is measured
-in one school year of lunches, and the lamination
-says the substitute is meant to last. Food prices
-drive the chain: protein leaves the lunchbox first,
-and a printed picture stands in for it. Lunchbox,
-laminated, printed photo and 190 school days all had
-zero hits in the 545 rival texts checked.
+Revised line after round 1 judged the first version
+at rank 253 of 1749: the same lunchbox scene, now
+with the price that caused it and a parent's order
+that acts the photograph out. Three duel judges
+against the fresh rival corpus (1809 valid texts)
+found this version stronger than the first in both
+orders: the $27 bird adds a second precise figure
+and names the food-price shock, the 190 days keep
+the duration falsifiable, and "Look, don't bite"
+turns the laminated photo into an instruction a
+reader repeats. The mechanism stays unique in the
+fresh corpus: photo of chicken, printed photo and
+190 school days all had zero rival hits, and the
+one rival photograph of food (a bread loyalty
+card) carries no price, duration or child.
 """
 
 import os
 
 ENTRY = (
     "In 2027 my daughter's lunchbox will hold plain "
-    "rice and a laminated photo of chicken, good "
-    "for 190 school days."
+    "rice and a laminated photo of chicken: $27 a "
+    "bird, 190 days, 'Look, don't bite.'"
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 140
