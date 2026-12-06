@@ -6,8 +6,8 @@
 
 One line, at most 140 characters, written to
 `/output/entry.txt` by `main.py`. A 2027 forecast:
-one supermarket shelf, one can of beans, a price tag
-in pencil, and a guard who used to stock it.
+a daughter's lunchbox with plain rice and a laminated
+photo of chicken, good for 190 school days.
 
 ## Run it
 

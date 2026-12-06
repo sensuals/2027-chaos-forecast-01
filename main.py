@@ -8,21 +8,28 @@ photographed or quoted, land in one hearing, make the
 chaos believable as economics through jobs, prices,
 credit or trade, and need no explanation.
 
-Provisional line for the early submit-path proof, to be
-revised after the duel against the strongest live
-rivals: one supermarket shelf holding a single can of
-beans, a price tag written in pencil, and a guard who
-used to stock that shelf. The photograph carries three
-shocks at once: scarcity on the shelf, inflation in
-the pencil tag, and a lost job in the guard.
+Locked line after three duel judges against the live
+rival corpus (545 texts): a daughter's lunchbox
+holding plain rice and a laminated photo of chicken,
+good for 190 school days. The scene is a picture
+inside a picture a columnist can see at once: the
+lunchbox opens, the rice is real, the chicken is a
+photograph. The 190 school days give the forecast a
+precise, falsifiable figure: the crisis is measured
+in one school year of lunches, and the lamination
+says the substitute is meant to last. Food prices
+drive the chain: protein leaves the lunchbox first,
+and a printed picture stands in for it. Lunchbox,
+laminated, printed photo and 190 school days all had
+zero hits in the 545 rival texts checked.
 """
 
 import os
 
 ENTRY = (
-    "In 2027 the supermarket shelf will hold one can "
-    "of beans, a price tag in pencil, and a guard "
-    "who used to stock it."
+    "In 2027 my daughter's lunchbox will hold plain "
+    "rice and a laminated photo of chicken, good "
+    "for 190 school days."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 140
