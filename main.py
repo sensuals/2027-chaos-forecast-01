@@ -8,29 +8,30 @@ photographed or quoted, land in one hearing, make the
 chaos believable as economics through jobs, prices,
 credit or trade, and need no explanation.
 
-Revised line after round 1 judged the first version
-at rank 253 of 1749: the same lunchbox scene, now
-with the price that caused it and a parent's order
-that acts the photograph out. Three duel judges
-against the fresh rival corpus (1809 valid texts)
-found this version stronger than the first in both
-orders: the $27 bird adds a second precise figure
-and names the food-price shock, the 190 days keep
-the duration falsifiable, and "Look, don't bite"
-turns the laminated photo into an instruction a
-reader repeats. The mechanism stays unique in the
-fresh corpus: photo of chicken, printed photo and
-190 school days all had zero rival hits, and the
-one rival photograph of food (a bread loyalty
-card) carries no price, duration or child.
+Revised again for round 3: the scene moves from a
+lunchbox at home to the cafeteria menu board,
+where the photograph is the meal on offer. Three
+duel judges against the round-1 neighbours and
+the fresh rival corpus found this version stronger
+than the lunchbox line in both orders: the child
+points instead of eating, the $27 bird and the
+190 days keep the price shock and its duration,
+9,400 children make it a system rather than one
+household, and "Pointing is free, lunch isn't"
+states the economics in words a reader repeats.
+The mechanism stays unique in the corpora: menu
+photo, pointing is free and 190 days all had zero
+rival hits, and the one rival menu photograph (a
+Big Mac board with a hiring note) has no child,
+no duration and no line a child would say.
 """
 
 import os
 
 ENTRY = (
-    "In 2027 my daughter's lunchbox will hold plain "
-    "rice and a laminated photo of chicken: $27 a "
-    "bird, 190 days, 'Look, don't bite.'"
+    "In 2027 my kid points at the menu photo, $27 a "
+    "bird, 190 days, one of 9,400: 'Pointing is "
+    "free, lunch isn't.'"
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 140
