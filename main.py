@@ -8,30 +8,31 @@ photographed or quoted, land in one hearing, make the
 chaos believable as economics through jobs, prices,
 credit or trade, and need no explanation.
 
-Revised again for round 3: the scene moves from a
-lunchbox at home to the cafeteria menu board,
-where the photograph is the meal on offer. Three
-duel judges against the round-1 neighbours and
-the fresh rival corpus found this version stronger
-than the lunchbox line in both orders: the child
-points instead of eating, the $27 bird and the
-190 days keep the price shock and its duration,
-9,400 children make it a system rather than one
-household, and "Pointing is free, lunch isn't"
-states the economics in words a reader repeats.
-The mechanism stays unique in the corpora: menu
-photo, pointing is free and 190 days all had zero
-rival hits, and the one rival menu photograph (a
-Big Mac board with a hiring note) has no child,
-no duration and no line a child would say.
+Revised again for round 4: the scene moves from
+the cafeteria to the clinic counter, where the
+crisis is arithmetic a reader can check. Dad's
+pills jump from $41 to $118; his $847 pension
+minus $791 rent leaves $56, which is $62 short
+of the pills alone. Sixty-eight seniors splitting
+tablets at Clinic 9 turns one household's shortfall
+into a system, and "Half a pill, full rent" states
+the trade in words a reader repeats. Three duel
+judges against the round-1 neighbours and the
+fresh rival corpus found this version stronger
+than the menu-board line in both orders, with a
+better record against the same neighbours and
+fresh rivals: the price jump gives the chaos a
+cause, the pension and rent give it a chain, and
+the split tablets give it a photograph.
 """
 
 import os
 
 ENTRY = (
-    "In 2027 my kid points at the menu photo, $27 a "
-    "bird, 190 days, one of 9,400: 'Pointing is "
-    "free, lunch isn't.'"
+    "2027: Dad's pills $41 to $118; pension $847, "
+    "rent $791, $56 left, $62 short. 68 seniors "
+    "split tablets, Clinic 9: 'Half a pill, full "
+    "rent.'"
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 140
